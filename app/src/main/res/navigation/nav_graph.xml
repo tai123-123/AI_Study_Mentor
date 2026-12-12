@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/askFragment">
+
+    <fragment
+        android:id="@+id/askFragment"
+        android:name="com.example.aistudymentor.ui.ask.AskFragment"
+        android:label="Hỏi bài" />
+
+    <fragment
+        android:id="@+id/historyFragment"
+        android:name="com.example.aistudymentor.ui.history.HistoryFragment"
+        android:label="Lịch sử" />
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.example.aistudymentor.ui.dashboard.DashboardFragment"
+        android:label="Tiến độ" />
+</navigation>

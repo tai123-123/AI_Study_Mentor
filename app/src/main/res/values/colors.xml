@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#1E56C5</color>
+    <color name="brand_dark">#143F96</color>
+    <color name="brand_soft">#EBF2FF</color>
+    <color name="brand_border">#C9DCFF</color>
+    <color name="teal">#0D7A68</color>
+    <color name="teal_soft">#E3F4F0</color>
+    <color name="bg">#F3F6FA</color>
+    <color name="surface_subtle">#F7F9FC</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="ink">#13233A</color>
+    <color name="muted">#5B6D82</color>
+    <color name="line">#DCE5EF</color>
+    <color name="chart_grid">#E8EFF6</color>
+    <color name="chart_bar_inactive">#94B4EC</color>
+    <color name="right_bg">#E4F5EE</color>
+    <color name="wrong_bg">#FDECEC</color>
+    <color name="warn_bg">#FFF6E6</color>
+    <color name="warn_ink">#8A5800</color>
+    <color name="danger">#C63636</color>
+    <color name="danger_soft">#FDECEC</color>
+    <color name="amber_soft">#FFF2DA</color>
+    <color name="amber_ink">#9E6300</color>
+    <color name="white">#FFFFFF</color>
+</resources>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI Study Mentor</string>
+    <string name="nav_ask">Hỏi bài</string>
+    <string name="nav_history">Lịch sử</string>
+    <string name="nav_dashboard">Tiến độ</string>
+    <string name="action_logout">Đăng xuất</string>
+    <string name="firebase_not_configured">Chưa cấu hình Firebase (thiếu google-services.json). Vui lòng xem README.md để thêm file cấu hình.</string>
+    <string name="api_key_missing">Chưa cấu hình GEMINI_API_KEY trong local.properties. Vui lòng xem README.md.</string>
+
+    <!-- Progress Dashboard -->
+    <string name="dashboard_title">Tiến độ học tập</string>
+    <string name="dashboard_subtitle">Theo dõi hành trình học tập của bạn</string>
+    <string name="dashboard_loading">Đang tải dữ liệu học tập…</string>
+    <string name="dashboard_error_title">Không thể tải tiến độ học tập</string>
+    <string name="dashboard_retry">Thử lại</string>
+    <string name="dashboard_empty_title">Bạn chưa có dữ liệu học tập.</string>
+    <string name="dashboard_empty_subtitle">Hãy bắt đầu đặt câu hỏi để theo dõi tiến độ của mình.</string>
+    <string name="dashboard_empty_cta">Đặt câu hỏi ngay</string>
+
+    <string name="stat_total_questions">Tổng câu hỏi</string>
+    <string name="stat_answered_questions">Câu hỏi đã giải</string>
+    <string name="stat_subjects">Số môn học</string>
+    <string name="stat_study_days">Ngày học tập</string>
+
+    <string name="section_weekly_activity">Hoạt động học tập tuần này</string>
+    <string name="section_weekly_subtitle">Thứ Hai đến Chủ Nhật · Hôm nay được làm nổi bật</string>
+    <string name="weekly_empty_hint">Tuần này bạn chưa đặt câu hỏi nào. Hãy bắt đầu một câu hỏi mới hôm nay.</string>
+
+    <string name="section_subject_stats">Thống kê theo môn học</string>
+    <string name="section_subject_subtitle">Số câu hỏi theo từng môn, sắp xếp từ cao đến thấp</string>
+
+    <string name="section_performance">Hiệu quả &amp; Chuỗi học tập</string>
+    <string name="label_current_streak">Chuỗi ngày hiện tại</string>
+    <string name="label_longest_streak">Kỷ lục chuỗi ngày</string>
+    <string name="btn_take_quiz">Làm quiz môn hỏi nhiều nhất</string>
+    <string name="btn_quiz_by_subject">Làm quiz môn học</string>
+
+    <!-- Subject quiz selection -->
+    <string name="subject_select_title">Làm quiz môn học</string>
+    <string name="subject_select_instruction">Chọn một môn học để làm quiz cá nhân hóa.</string>
+    <string name="subject_select_start">Bắt đầu làm quiz</string>
+    <string name="subject_select_insufficient">Bạn chưa có đủ lịch sử học tập ở môn này để tạo quiz cá nhân hóa. Hãy đặt câu hỏi với AI về môn học trước nhé!</string>
+    <string name="subject_select_back">Quay lại chọn môn</string>
+    <string name="subject_select_go_ask">Đến màn Hỏi bài</string>
+    <string name="subject_select_none">Vui lòng chọn một môn học trước khi bắt đầu.</string>
+
+    <!-- Personalized Subject Quiz -->
+    <string name="subject_quiz_title">Làm quiz môn học</string>
+    <string name="subject_quiz_loading">Đang phân tích lịch sử học tập và tạo 5 câu quiz cá nhân hóa…</string>
+    <string name="subject_quiz_limited_notice">Lịch sử môn này còn ít (%1$d câu hỏi), nên một số câu sẽ mở rộng từ kiến thức cốt lõi cùng môn học.</string>
+    <string name="subject_quiz_prev">Câu trước</string>
+    <string name="subject_quiz_next">Câu tiếp theo</string>
+    <string name="subject_quiz_submit">Nộp bài</string>
+    <string name="subject_quiz_retry">Thử lại</string>
+    <string name="subject_quiz_back_select">Quay lại chọn môn</string>
+
+    <!-- Subject Quiz Result -->
+    <string name="subject_quiz_result_title">Kết quả bài quiz</string>
+    <string name="subject_quiz_saving">Đang lưu kết quả lên hệ thống…</string>
+    <string name="subject_quiz_saved">Kết quả đã được lưu vào hồ sơ học tập.</string>
+    <string name="subject_quiz_save_failed">Không lưu được kết quả lên máy chủ. Vui lòng kiểm tra kết nối mạng.</string>
+    <string name="subject_quiz_retry_save">Thử lưu lại</string>
+    <string name="subject_quiz_review_topics_title">Chủ đề nên ôn tập lại</string>
+    <string name="subject_quiz_perfect_topics">Tuyệt vời! Bạn đã nắm vững tất cả các chủ đề trong bài quiz này.</string>
+    <string name="subject_quiz_details_title">Chi tiết từng câu hỏi</string>
+    <string name="subject_quiz_another">Làm quiz môn khác</string>
+    <string name="subject_quiz_done">Về trang Tiến độ</string>
+
+    <string name="section_recent_activity">Hoạt động học tập gần đây</string>
+    <string name="action_view_history">Xem lịch sử</string>
+    <string name="recent_image_fallback">(Câu hỏi bằng ảnh)</string>
+</resources>
